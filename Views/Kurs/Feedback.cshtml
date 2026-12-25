@@ -1,0 +1,18 @@
+@model Aday
+
+<div>
+    <h3 class="display-4">Tebrikler @Model.FirstName @Model.LastName</h3>
+    <p class="lead">Başvurunuz <mark>başarı</mark> ile alınmıştır</p>
+    <p class="lead">Tebrikler...</p>
+    <hr />
+    <blockquote class ="blockquote">
+        Seçmiş olduğunuz kurs :@Model.SecilenKurs
+    </blockquote>
+    <p class ="lead">Kayıt Tarihi :@Model.KayitTar</p> 
+
+    <div class="btn-group">
+        <a class="btn btn-outline-success" asp-action="Index">Başvurular</a>
+        <a class="btn btn-success" asp-action="Index" asp-controller="Home">Ana Sayfa</a>
+    </div>
+
+</div>

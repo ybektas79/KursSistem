@@ -1,0 +1,35 @@
+@model IEnumerable<Aday>
+
+@if(Model.Count()>0)
+{
+    <h6 class="display-6">
+        Başvuru Listesi(@Model.Count())
+    </h6> 
+    <table class="table table-hover table-striped">
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Ad Soyad</th>
+                <th>Kayıt Tarihi</th>
+                <th>Kurs</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(Aday aday in Model)
+            {
+                <tr>
+                    <th>@aday.Email</th>
+                    <th>@aday.FirstName @aday.LastName</th>
+                    <th>@aday.KayitTar</th>
+                    <th>@aday.SecilenKurs</th>
+                </tr>
+            }
+        </tbody>
+    </table>
+}else
+{
+    <div class="alert alert-info">
+        Şuan hiç kurisyer bulunmuyor.Başvuru için 
+        <a class="alert-link" asp-action="Basvuru">tıklayınız.</a>
+    </div>
+} 
